@@ -1,0 +1,96 @@
+h1{
+    font-size: 3rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+body{
+    background-color: rgba(226, 226, 226, 0.588);
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.filters {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto 25px auto;
+  justify-content: center; 
+  align-items: center;     
+
+}
+
+#searchBtn{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid blue;
+    border-radius: 8px;
+}
+
+#district{
+    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid black;
+    color: darkgrey;
+}
+
+#level{
+    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid black;
+    color: darkgrey;
+}
+
+#searchText{
+    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid black;
+    color: darkgrey;
+}
+
+.results{
+  margin-top: 20px;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card{
+  border: 1px solid whitesmoke;
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(122, 122, 122, 0.1);
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(92, 92, 92);
+}
+
+.tag {
+  display: inline-block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #58b1f1;
+  color: blue;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+
+@media (min-width: 1024px){
+  #results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
